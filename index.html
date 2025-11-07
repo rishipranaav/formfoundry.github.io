@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Foundry - Your All in One Manufacturing Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-container">
+      <img src="images/logo.png" alt="Form Foundry Logo" class="logo">
+      <div class="header-text">
+        <h1 class="site-title">Form Foundry</h1>
+        <p class="tagline">your all in one manufacturing guide</p>
+        <p class="author">by <strong>Rishi Pranaav A</strong> (Guided by <strong>Dr. Murali S</strong>)</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+    <section class="search-section">
+      <input type="text" id="searchBar" placeholder="Search topics..." />
+    </section>
+
+    <section class="units-section">
+      <h2>Units</h2>
+      <ul class="unit-list">
+        <li><a href="units/unit1/index.html">Unit 1 – Metal Casting & Forming</a></li>
+        <li><a href="units/unit2/index.html">Unit 2 – Metal Cutting Theory</a></li>
+        <li><a href="units/unit3/index.html">Unit 3 – Welding & Additive Manufacturing</a></li>
+        <li><a href="units/unit4/index.html">Unit 4 – Metrology & Measurement</a></li>
+        <li><a href="units/unit5/index.html">Unit 5 – CMM, Optical & Modern Methods</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>© 2025 Form Foundry | Created by Rishi Pranaav A</p>
+  </footer>
+
+  <button id="backToTop" title="Back to top">↑</button>
+
+  <script>
+    const btn = document.getElementById("backToTop");
+    window.onscroll = () => {
+      btn.style.display = (document.documentElement.scrollTop > 200) ? "block" : "none";
+    };
+    btn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  </script>
+
+</body>
+</html>

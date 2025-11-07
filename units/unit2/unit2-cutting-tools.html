@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cutting Tools and Tool Signature | Form Foundry</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="../images/logo.png" alt="Form Foundry Logo" class="logo" />
+      <div>
+        <h1>Form Foundry</h1>
+        <p class="tagline"><em>your all in one manufacturing guide</em></p>
+        <p class="author-line">by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <h2>Unit 2: Cutting Tools and Tool Signature</h2>
+
+    <p>
+      Every machining process — whether it’s turning, milling, or drilling — needs a cutting tool.
+      The tool is the heart of the machine, shaping the metal to the desired form.
+      But to use it effectively, we must understand its geometry and tool signature.
+    </p>
+
+    <h3>🔹 What is a Cutting Tool?</h3>
+    <p>
+      A cutting tool is a sharp-edged device used to remove material from a workpiece.
+      It does this by concentrating force at a small area, shearing off the metal in the form of chips.
+    </p>
+    <figure class="image-placeholder">
+      <img src="../images/unit2/single-point-cutting-tool.jpg" alt="Single point cutting tool removing material on a lathe" />
+      <figcaption>Single-point cutting tool removing metal on a lathe.</figcaption>
+    </figure>
+
+    <h3>🔹 Types of Cutting Tools</h3>
+    <ul>
+      <li><strong>Single-point tool</strong> – Has one cutting edge. Used in turning, shaping, and planning operations.</li>
+      <li><strong>Multi-point tool</strong> – Has multiple cutting edges. Used in drilling, milling, and grinding.</li>
+    </ul>
+
+    <h3>🔹 Parts of a Single-Point Cutting Tool</h3>
+    <p>
+      A single-point cutting tool has several important parts:
+    </p>
+    <ul>
+      <li><strong>Shank</strong> – The main body of the tool held by the tool post.</li>
+      <li><strong>Face</strong> – The surface over which the chip slides.</li>
+      <li><strong>Flank</strong> – The surface opposite to the machined surface.</li>
+      <li><strong>Cutting edge</strong> – The sharp edge that does the actual cutting.</li>
+      <li><strong>Nose</strong> – The rounded tip between the cutting edges.</li>
+    </ul>
+    <figure class="image-placeholder">
+      <img src="../images/unit2/tool-parts-diagram.jpg" alt="Labeled parts of a single-point cutting tool" />
+      <figcaption>Parts of a single-point cutting tool labeled clearly.</figcaption>
+    </figure>
+
+    <h3>🔹 Tool Angles and Geometry</h3>
+    <p>
+      The performance of a cutting tool depends a lot on its geometry — especially its angles.
+      These angles decide how easily the chip flows, how strong the tool is, and how good the surface finish will be.
+    </p>
+    <ul>
+      <li><strong>Rake angle</strong> – Helps the chip flow smoothly.</li>
+      <li><strong>Relief (clearance) angle</strong> – Prevents rubbing between tool and workpiece.</li>
+      <li><strong>Cutting edge angle</strong> – Directs the chip flow.</li>
+      <li><strong>Nose radius</strong> – Provides better surface finish and tool life.</li>
+    </ul>
+    <figure class="image-placeholder">
+      <img src="../images/unit2/rake-clearance-angle.jpg" alt="Diagram showing rake and clearance angles on a cutting tool" />
+      <figcaption>Diagram showing rake and clearance angles on a cutting tool.</figcaption>
+    </figure>
+
+    <h3>🔹 Tool Signature (Tool Designation)</h3>
+    <p>
+      Tool signature is a standardized way of expressing the geometry of a cutting tool using a set of angles in a specific order.
+    </p>
+    <p><strong>Example:</strong> 8° – 10° – 6° – 8° – 15° – 0.5 mm</p>
+    <ul>
+      <li>Back rake angle</li>
+      <li>Side rake angle</li>
+      <li>End relief angle</li>
+      <li>Side relief angle</li>
+      <li>End cutting edge angle</li>
+      <li>Nose radius</li>
+    </ul>
+    <p>This system is used to quickly identify a tool’s cutting geometry.</p>
+
+    <h3>🔹 Material for Cutting Tools</h3>
+    <p>
+      The tool material must be harder than the workpiece and capable of withstanding high heat.
+    </p>
+    <ul>
+      <li><strong>High Speed Steel (HSS)</strong> – Tough and cheap, used in general machining.</li>
+      <li><strong>Carbides</strong> – Very hard and wear-resistant, used for high-speed cutting.</li>
+      <li><strong>Ceramics & CBN</strong> – Used for very hard materials and fine finishes.</li>
+      <li><strong>Diamond</strong> – The hardest material, used for precision cutting.</li>
+    </ul>
+
+    <h3>🔹 Summary</h3>
+    <p>
+      Cutting tools are the key players in every machining operation.
+      Understanding tool geometry and signature helps in choosing the right tool for the job — improving accuracy, surface finish, and tool life.
+    </p>
+    <blockquote>
+      “A smart machinist doesn’t just run the machine — he understands the tool.”
+    </blockquote>
+  </main>
+
+  <footer>
+    <p>© 2025 Form Foundry — by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+  </footer>
+
+  <button id="backToTop" title="Go to top">↑</button>
+  <script>
+    const btn = document.getElementById('backToTop');
+    window.onscroll = function() {
+      btn.style.display = document.documentElement.scrollTop > 200 ? 'block' : 'none';
+    };
+    btn.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>

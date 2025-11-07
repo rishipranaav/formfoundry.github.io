@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orthogonal and Oblique Cutting Mechanics | Form Foundry</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="../images/logo.png" alt="Form Foundry Logo" class="logo" />
+      <div>
+        <h1>Form Foundry</h1>
+        <p class="tagline"><em>your all in one manufacturing guide</em></p>
+        <p class="author-line">by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <h2>Unit 2: Orthogonal and Oblique Cutting Mechanics</h2>
+    <p>
+      Cutting metal might look simple from the outside — just a tool removing material from a block — 
+      but a lot of interesting mechanics happen at that small cutting zone. 
+      Understanding how the tool and workpiece interact helps us design better tools and get smoother cuts.
+    </p>
+
+    <h3>🔹 What is Metal Cutting?</h3>
+    <p>
+      Metal cutting is a process of removing unwanted material from a workpiece in the form of chips using a cutting tool.
+      This happens on machines like lathes, milling machines, and drilling machines.
+    </p>
+    <figure class="image-placeholder">
+      <img src="../images/unit2/chip-formation-lathe.jpg" alt="Chip formation on a lathe showing cutting tool and workpiece" />
+      <figcaption>Chip formation on a lathe — the cutting tool removing material from the workpiece.</figcaption>
+    </figure>
+
+    <h3>🔹 Orthogonal Cutting</h3>
+    <p>
+      In orthogonal cutting, the cutting edge of the tool is perpendicular to the direction of cutting.
+      It’s a 2D cutting process — easy to analyze and understand.
+    </p>
+    <p><em>Imagine slicing a carrot straight down — that’s orthogonal cutting.</em></p>
+
+    <ul>
+      <li>Simple cutting geometry.</li>
+      <li>Chips flow in a single direction.</li>
+      <li>Easier to calculate forces.</li>
+      <li>Used mainly for studying and analysis, not actual industrial cutting.</li>
+    </ul>
+
+    <h3>🔹 Oblique Cutting</h3>
+    <p>
+      In oblique cutting, the cutting edge of the tool is inclined (not 90°) to the direction of motion.
+      This is the real-life cutting condition in most machining operations.
+    </p>
+    <ul>
+      <li>Chips flow sideways (not straight).</li>
+      <li>Smoother cutting, less force needed.</li>
+      <li>Better surface finish and longer tool life.</li>
+    </ul>
+    <figure class="image-placeholder">
+      <img src="../images/unit2/orthogonal-vs-oblique.jpg" alt="Comparison of orthogonal and oblique cutting geometry" />
+      <figcaption>Side-by-side comparison: Orthogonal (left) vs. Oblique (right) cutting mechanics.</figcaption>
+    </figure>
+
+    <h3>🔹 Chip Formation</h3>
+    <p>
+      When the tool cuts the metal, a layer of material slides over itself and forms a chip.
+      Depending on the conditions, the chips can look different:
+    </p>
+    <ul>
+      <li><strong>Continuous chips</strong> – Smooth and ribbon-like, formed in ductile materials.</li>
+      <li><strong>Discontinuous chips</strong> – Broken pieces, formed in brittle materials.</li>
+      <li><strong>Built-up edge</strong> – Tiny particles stick to the cutting edge due to high pressure and temperature.</li>
+    </ul>
+    <p>Good machining aims to produce continuous chips with proper control.</p>
+
+    <h3>🔹 Merchant’s Circle Analysis (Simple Idea)</h3>
+    <p>
+      The Merchant’s Circle is a graphical method used to understand the relationship between:
+    </p>
+    <ul>
+      <li>Cutting force (<strong>Fc</strong>)</li>
+      <li>Thrust force (<strong>Ft</strong>)</li>
+      <li>Shear angle</li>
+      <li>Friction angle</li>
+    </ul>
+    <p>
+      It helps calculate power, tool forces, and efficiency in metal cutting.
+      You don’t need to memorize the whole circle — just remember that the shear plane is where the chip slides off, 
+      and controlling this plane gives better machining results.
+    </p>
+    <figure class="image-placeholder">
+      <img src="../images/unit2/merchants-circle.jpg" alt="Merchant’s Circle diagram with labeled forces" />
+      <figcaption>Merchant’s Circle diagram showing cutting, thrust, shear, and friction forces.</figcaption>
+    </figure>
+  </main>
+
+  <footer>
+    <p>© 2025 Form Foundry — by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+  </footer>
+
+  <button id="backToTop" title="Go to top">↑</button>
+  <script>
+    const btn = document.getElementById('backToTop');
+    window.onscroll = function() {
+      btn.style.display = document.documentElement.scrollTop > 200 ? 'block' : 'none';
+    };
+    btn.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>

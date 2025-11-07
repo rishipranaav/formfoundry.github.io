@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unit 1 – Metal Casting &amp; Forming | Form Foundry</title>
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+  <!-- simple header -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="../../index.html" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
+        <img src="../../logo.png" alt="Form Foundry Logo" class="logo" />
+        <h1 class="site-title">Form Foundry</h1>
+      </a>
+    </div>
+  </header>
+
+  <main class="main-content" style="margin-top:80px;">
+    <article>
+      <h2 style="font-family: 'Inter', sans-serif;">Unit 1 – Metal Casting &amp; Forming</h2>
+      <p>Select a subtopic from the list below to open its dedicated page.</p>
+
+      <ul class="unit-list">
+        <li><a href="unit1-casting-patterns.html">Casting patterns</a></li>
+        <li><a href="unit1-moulding-gating.html">Moulding Sands and Gating System</a></li>
+        <li><a href="unit1-special-casting.html">Metal Casting & Forming</a></li>
+        <li><a href="diecasting.html">Die &amp; Centrifugal Casting</a></li>
+        <li><a href="forming.html">Hot/Cold Working &amp; Forming Processes</a></li>
+      </ul>
+
+      <p style="margin-top:18px;"><a href="../../index.html">← Back to Home</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made by Rishi Pranaav A | Guided by Dr. Murali S</p>
+    <button id="backToTop" title="Back to top">↑</button>
+  </footer>
+
+  <script>
+    // Reuse the same back-to-top behavior for unit pages
+    const backToTop = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      if (!backToTop) return;
+      backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+    });
+    if (backToTop) backToTop.addEventListener("click", ()=> window.scrollTo({top:0, behavior:'smooth'}));
+  </script>
+</body>
+</html>

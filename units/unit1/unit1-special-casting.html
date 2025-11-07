@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Special Casting Processes | Form Foundry</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="../images/logo.png" alt="Form Foundry Logo" class="logo" />
+      <div>
+        <h1>Form Foundry</h1>
+        <p class="tagline"><em>your all in one manufacturing guide</em></p>
+        <p class="author-line">by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <h2>Unit 1: Special Casting Processes</h2>
+    <p>
+      While sand casting is great for many applications, it isn’t always the best option — especially when we need high precision, smooth surfaces,
+      or mass production. That’s where special casting processes like die casting and centrifugal casting come in.
+    </p>
+
+    <h3>🔹 Die Casting</h3>
+    <p>
+      Die casting is a process where molten metal is forced into a metal mold (called a die) under high pressure. The die is made of hardened steel
+      and can be used repeatedly — perfect for mass production. It’s mostly used for non-ferrous metals like aluminum, zinc, and magnesium.
+    </p>
+    <figure class="image-placeholder">
+      <img src="../images/unit1/die-casting-machine.jpg" alt="Die casting machine showing die halves and injection process" />
+      <figcaption>Die casting machine showing two die halves and molten metal injection.</figcaption>
+    </figure>
+
+    <h3>🔹 Steps in Die Casting</h3>
+    <ol>
+      <li><strong>Clamping</strong> – The two halves of the die are closed tightly.</li>
+      <li><strong>Injection</strong> – Molten metal is injected into the die cavity at high pressure.</li>
+      <li><strong>Cooling</strong> – The metal cools and solidifies inside the die.</li>
+      <li><strong>Ejection</strong> – The die opens, and ejector pins push the casting out.</li>
+      <li><strong>Trimming</strong> – Excess material (flash) is removed from the casting.</li>
+    </ol>
+
+    <h3>🔹 Advantages of Die Casting</h3>
+    <ul>
+      <li>Excellent dimensional accuracy.</li>
+      <li>Very smooth surface finish.</li>
+      <li>High production rate — thousands of parts can be made using one die.</li>
+      <li>Little or no machining required after casting.</li>
+    </ul>
+
+    <h3>🔹 Limitations</h3>
+    <ul>
+      <li>High setup cost due to expensive dies.</li>
+      <li>Only suitable for low melting point metals.</li>
+      <li>Not economical for small production runs.</li>
+    </ul>
+    <figure class="image-placeholder">
+      <img src="../images/unit1/die-cast-parts.jpg" alt="Aluminum die-cast parts like engine covers or handles" />
+      <figcaption>Aluminum die-cast parts — engine covers and handles.</figcaption>
+    </figure>
+
+    <h3>🔹 Centrifugal Casting</h3>
+    <p>
+      Centrifugal casting is quite different. Here, molten metal is poured into a rotating mold. Because of the rotation,
+      the molten metal is thrown outward by centrifugal force, and the heavier metal settles against the mold wall while impurities move to the center.
+      This gives very dense, strong, and defect-free castings — ideal for pipes, bearings, and cylinders.
+    </p>
+    <figure class="image-placeholder">
+      <img src="../images/unit1/centrifugal-casting-diagram.jpg" alt="Diagram showing molten metal spinning in a cylindrical mold" />
+      <figcaption>Molten metal spinning inside a rotating cylindrical mold.</figcaption>
+    </figure>
+
+    <h3>🔹 Types of Centrifugal Casting</h3>
+    <ul>
+      <li><strong>True centrifugal casting</strong> – Used for hollow shapes like pipes and bushings.</li>
+      <li><strong>Semi-centrifugal casting</strong> – Used for solid parts like wheels.</li>
+      <li><strong>Centrifuge casting</strong> – Used for small precision parts placed around a central sprue.</li>
+    </ul>
+
+    <h3>🔹 Advantages of Centrifugal Casting</h3>
+    <ul>
+      <li>Excellent strength and grain structure due to high pressure during solidification.</li>
+      <li>Very few defects like porosity or shrinkage.</li>
+      <li>No need for cores in making hollow parts.</li>
+      <li>High material yield.</li>
+    </ul>
+
+    <h3>🔹 Limitations</h3>
+    <ul>
+      <li>Equipment is expensive.</li>
+      <li>Not suitable for very complex shapes.</li>
+      <li>Requires careful balancing during rotation.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>© 2025 Form Foundry — by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+  </footer>
+
+  <button id="backToTop" title="Go to top">↑</button>
+  <script>
+    const btn = document.getElementById('backToTop');
+    window.onscroll = function() {
+      btn.style.display = document.documentElement.scrollTop > 200 ? 'block' : 'none';
+    };
+    btn.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>

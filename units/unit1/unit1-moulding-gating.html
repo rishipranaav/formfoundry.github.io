@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moulding Sands and Gating System | Form Foundry</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="../images/logo.png" alt="Form Foundry Logo" class="logo" />
+      <div>
+        <h1>Form Foundry</h1>
+        <p class="tagline"><em>your all in one manufacturing guide</em></p>
+        <p class="author-line">by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    <h2>Unit 1: Moulding Sands and Gating System</h2>
+    <p>
+      When we make a casting, the mold is usually made using sand, because it’s cheap, easy to shape,
+      and can withstand high temperatures. But not just any sand can be used — it needs special properties
+      to handle molten metal safely and accurately.
+    </p>
+
+    <h3>🔹 Moulding Sand</h3>
+    <p>
+      Moulding sand is a mixture of silica sand, clay, water, and sometimes other additives to improve performance.
+      The main job of this sand is to create a cavity that exactly matches the shape of the part we want to cast.
+    </p>
+    <figure class="image-placeholder">
+      <img src="../images/unit1/moulding-cross-section.jpg" alt="Cross-section of sand mold showing cavity, cope, drag, and gating system" />
+      <figcaption>Cross-section of a sand mold showing cavity, cope, drag, and gating system.</figcaption>
+    </figure>
+
+    <h3>🔹 Properties of a Good Moulding Sand</h3>
+    <ul>
+      <li><strong>Refractoriness</strong> – Ability to withstand high temperatures without melting or breaking down.</li>
+      <li><strong>Permeability</strong> – Allows gases and steam to escape during pouring.</li>
+      <li><strong>Cohesiveness</strong> – Sand grains should stick together properly to retain the mold shape.</li>
+      <li><strong>Plasticity</strong> – Should be moldable when mixed with water.</li>
+      <li><strong>Strength</strong> – Should be strong enough to resist metal pressure.</li>
+      <li><strong>Collapsibility</strong> – Should break easily after solidification for easy removal of the casting.</li>
+    </ul>
+
+    <h3>🔹 Types of Moulding Sand</h3>
+    <ul>
+      <li><strong>Green sand</strong> – Moist sand used directly for molding. Common and cheap.</li>
+      <li><strong>Dry sand</strong> – Green sand that’s dried before use, giving better strength.</li>
+      <li><strong>Loam sand</strong> – Very fine sand used for large castings.</li>
+      <li><strong>Facing sand</strong> – Used on the mold surface to get a smooth finish.</li>
+      <li><strong>Backing sand</strong> – Used to fill the rest of the mold behind the facing sand.</li>
+    </ul>
+
+    <h3>🔹 Gating System – The Path for Molten Metal</h3>
+    <p>
+      Once we have the mold, we need a proper way to pour molten metal into it. That’s where the gating system comes in.
+      The gating system is like a network of channels that guides the molten metal smoothly into the mold cavity.
+    </p>
+    <p>It consists of:</p>
+    <ul>
+      <li><strong>Pouring basin</strong> – Where molten metal is first poured.</li>
+      <li><strong>Sprue</strong> – The vertical channel that takes the metal down.</li>
+      <li><strong>Runner</strong> – Horizontal channel that distributes metal to different parts.</li>
+      <li><strong>Gate (ingate)</strong> – The final entry through which metal enters the cavity.</li>
+    </ul>
+    <figure class="image-placeholder">
+      <img src="../images/unit1/gating-system-diagram.jpg" alt="Labeled diagram of gating system showing pouring basin, sprue, runner, gate, and riser" />
+      <figcaption>Labeled gating system: pouring basin, sprue, runner, gate, and riser.</figcaption>
+    </figure>
+
+    <h3>🔹 Risers – The Feeders of Metal</h3>
+    <p>
+      When metal solidifies, it shrinks. If we don’t compensate for that, the casting may have cavities or holes.
+      To avoid this, we use risers — extra reservoirs of molten metal that feed the casting as it cools.
+      You can think of risers as “backup tanks” that prevent hollow spaces from forming inside.
+    </p>
+
+    <h3>🔹 Simple Numericals (Understanding the Idea)</h3>
+    <p>
+      Sometimes, you might be asked simple questions like calculating the pouring time or gating ratio.
+      For example:
+    </p>
+    <p><em>Gating ratio 1:2:1 means</em> — for every 1 part of the sprue area, we have 2 parts of runner area and 1 part of gate area.</p>
+    <p>The idea is to make the flow smooth and avoid turbulence.</p>
+  </main>
+
+  <footer>
+    <p>© 2025 Form Foundry — by Rishi Pranaav A (Guided by Dr. Murali S)</p>
+  </footer>
+
+  <button id="backToTop" title="Go to top">↑</button>
+  <script>
+    const btn = document.getElementById('backToTop');
+    window.onscroll = function() {
+      btn.style.display = document.documentElement.scrollTop > 200 ? 'block' : 'none';
+    };
+    btn.onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+</body>
+</html>
